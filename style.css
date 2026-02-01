@@ -1,0 +1,64 @@
+body{
+    background: #262A30;
+    margin: 0;
+    padding: 0;
+}
+.container{
+    display: flex;
+    margin: auto;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+.full-part{
+    width: 500px;
+    border: 1px solid #fff;
+    padding: 50px;
+    background-color: #03062b;
+    border-radius: 10px;
+
+    .input-box{
+        h2{
+            color: #fff;
+            margin-bottom: 20px;
+        }
+        input{
+            width: 100%;
+            margin-bottom: 0px;
+            padding: 7px;
+            border-radius: 7px;
+        }
+    }
+    .short-url-box{
+        position: relative;
+        p{
+            width: 100%;
+            color: #fff;
+            min-height: 0;
+            margin: 20px 0px 20px 0px;
+            text-align: start;
+            transition: max-height 1s;
+        }
+        .copy-icon{
+            width: 30px;
+            position: absolute;
+            top: 0;
+            right: 0;
+            display: none;
+        }
+    }
+    .button{
+        button{
+            background-color: #fff;
+            font-weight: 500;
+            margin-top: 0px;
+            width: 100%;
+            border-radius: 7px;
+        }
+    }
+}
+.show-image{
+    max-height: 300px;
+}
+
